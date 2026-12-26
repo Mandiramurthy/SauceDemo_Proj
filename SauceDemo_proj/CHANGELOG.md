@@ -13,3 +13,6 @@ The following steps were used to generate this project:
 - Create `eslint.config.js` to enable linting.
 - Add project to solution.
 - Write this file.
+## Git Branch Practice
+- Created login-test branch.
+- Practising branch switching and merging.
