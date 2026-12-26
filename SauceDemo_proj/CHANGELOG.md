@@ -16,3 +16,6 @@ The following steps were used to generate this project:
 ## Git Branch Practice
 - Created login-test branch.
 - Practising branch switching and merging.
+- ## Pull Request Practice
+- Created a separate branch for PR workflow.
+- Practising code review and collaboration through GitHub.
