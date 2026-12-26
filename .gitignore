@@ -1,0 +1,31 @@
+
+# Node dependencies
+node_modules/
+
+# Playwright generated files
+**/test-results/
+**/playwright-report/
+**/blob-report/
+**/playwright/.cache/
+
+# Visual Studio files
+.vs/
+bin/
+obj/
+
+# Environment files
+.env
+.env.*
+
+# Generated TypeScript files
+*.d.ts
+*.d.ts.map
+*.js.map
+*.tsbuildinfo
+
+# Generated JavaScript files
+SauceDemo_proj/app.js
+SauceDemo_proj/LinearCode/tests/linearMode.spec.js
+
+# Build output
+dist/

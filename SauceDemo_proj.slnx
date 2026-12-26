@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SauceDemo_proj/SauceDemo_proj.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
